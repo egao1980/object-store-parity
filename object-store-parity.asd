@@ -1,7 +1,7 @@
 (defsystem "object-store-parity"
   :version "0.1.0"
   :description "Interop canary: object-store-backend-s3 SigV4 vs dockerized SeaweedFS"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("object-store-protocol"
                "object-store-backend-s3"
