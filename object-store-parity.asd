@@ -18,7 +18,7 @@
   :in-order-to ((test-op (test-op "object-store-parity/tests"))))
 
 (defsystem "object-store-parity/tests"
-  :depends-on ("object-store-parity" "rove")
+  :depends-on ("object-store-parity" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
